@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+agent-sessions/
+googlesuper_tools_raw.json
+github_tools_raw.json
